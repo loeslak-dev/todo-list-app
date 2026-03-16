@@ -1,0 +1,12 @@
+div.app-container {
+  display: flex;
+  width: 100%;
+}
+
+#w20 {
+  width: 20%;
+}
+
+#w80 {
+  width: 80%
+}

@@ -1,0 +1,18 @@
+nav.nav-container {
+  background-color: blueviolet;
+  border-right: 2px solid var(--color-border);
+  height: 100vh;
+  min-width: 180px;
+  padding-top: 30px;
+  justify-content: center;
+}
+
+h1{
+  margin: 10px;
+  padding: auto;
+}
+
+ul{
+  margin: 0;
+  padding: 0;
+}
