@@ -1,6 +1,5 @@
-// import Count from './features/count/Count';
-import Tasks from './components/task/Tasks'
-import Navbar from './components/navbar/Navbar'
+import TaskList from './components/Task/TaskList'
+import Navbar from './components/Navbar/Navbar'
 import './App.css'
 
 function App() {
@@ -12,8 +11,8 @@ function App() {
       </aside>
       <main id='w80'>
         <h1>My todo list</h1>
-        {/* <Count></Count> */}
-        <Tasks></Tasks>
+        <hr />
+        <TaskList></TaskList>
       </main>
     </div>
   )
